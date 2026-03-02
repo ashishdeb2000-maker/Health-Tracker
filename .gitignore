@@ -1,0 +1,26 @@
+# ─── Secrets (NEVER commit these) ────────────────────────────────────────────
+#backend/.env
+backend/service-account.json
+backend/database.json
+
+# ─── Dependencies ─────────────────────────────────────────────────────────────
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# ─── Build Outputs ────────────────────────────────────────────────────────────
+frontend/dist/
+frontend/build/
+
+# ─── Logs ─────────────────────────────────────────────────────────────────────
+*.log
+npm-debug.log*
+
+# ─── Editor ───────────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+.vscode/settings.json
+
+.vite
+dist
+.txt

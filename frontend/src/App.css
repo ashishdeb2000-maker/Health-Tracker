@@ -1,0 +1,4 @@
+/* Reset any leftover App.css — all styles now live in index.css */
+#root {
+  min-height: 100vh;
+}
